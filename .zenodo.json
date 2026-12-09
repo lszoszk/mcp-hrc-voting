@@ -1,0 +1,18 @@
+{
+  "title": "mcp-hrc-voting: MCP server for UN human rights voting records (CHR · HRC · GA Third Committee)",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "description": "Model Context Protocol server that lets AI assistants query how States voted at the UN Commission on Human Rights, the Human Rights Council and the General Assembly's Third Committee, from an offline snapshot of the HRC Voting dataset (v1.2.0), with the dataset's methodological safeguards built in. The server code is licensed under Apache-2.0. The bundled data in data/ are the HRC Voting dataset and keep its licence (PolyForm Noncommercial 1.0.0).",
+  "creators": [
+    {
+      "name": "Szoszkiewicz, Łukasz",
+      "affiliation": "Adam Mickiewicz University, Poznań",
+      "orcid": "0000-0001-6671-2893"
+    }
+  ],
+  "keywords": ["Model Context Protocol", "human rights", "United Nations", "Human Rights Council", "voting records", "research software"],
+  "related_identifiers": [
+    {"identifier": "https://doi.org/10.5281/zenodo.21281232", "relation": "isSupplementTo", "scheme": "doi", "resource_type": "dataset"}
+  ]
+}
