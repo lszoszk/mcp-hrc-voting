@@ -1,6 +1,6 @@
 # mcp-hrc-voting
 
-[![MCP](https://img.shields.io/badge/MCP-Server-blue)](https://modelcontextprotocol.io) [![Node](https://img.shields.io/badge/Node-18%2B-brightgreen)](https://nodejs.org) [![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21281232.svg)](https://doi.org/10.5281/zenodo.21281232)
+[![MCP](https://img.shields.io/badge/MCP-Server-blue)](https://modelcontextprotocol.io) [![Node](https://img.shields.io/badge/Node-18%2B-brightgreen)](https://nodejs.org) [![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25004439.svg)](https://doi.org/10.5281/zenodo.25004439) [![Dataset DOI](https://img.shields.io/badge/dataset%20DOI-10.5281%2Fzenodo.21281232-blue)](https://doi.org/10.5281/zenodo.21281232)
 
 Model Context Protocol server for **UN human-rights voting records**: how States voted at the Commission on
 Human Rights (1946–2006), the Human Rights Council (2006–) and, as plenary votes, the General Assembly's Third
@@ -123,7 +123,7 @@ snapshot, this server and the skill's `hrcv.py`, are kept honest against each ot
 
 ## Cite
 
-> Szoszkiewicz, Ł. (2026). *mcp-hrc-voting* (v1.2.0) [Software]. https://github.com/lszoszk/mcp-hrc-voting
+> Szoszkiewicz, Ł. (2026). *mcp-hrc-voting* (v1.2.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25004439
 
 and the dataset: Szoszkiewicz, Ł. (2026). *UN Human Rights Voting Records — CHR · HRC · GA Third Committee* (v1.2.0)
 [Software]. Zenodo. https://doi.org/10.5281/zenodo.21281232. Cite resolutions by their UN symbol and, for a tally, the OHCHR
