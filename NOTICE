@@ -1,0 +1,14 @@
+mcp-hrc-voting
+Copyright 2026 Łukasz Szoszkiewicz (Adam Mickiewicz University, Poznań)
+https://github.com/lszoszk/mcp-hrc-voting
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+Versions published before 9 December 2026 were licensed under the PolyForm
+Noncommercial License 1.0.0.
+
+The licence covers the code. It does not cover the bundled voting records in
+data/, which are the HRC Voting dataset (https://github.com/lszoszk/hrc-voting)
+and keep that dataset's licence (PolyForm Noncommercial 1.0.0). The underlying
+records are public United Nations documents, and the General Assembly voting
+data are "Copyright, United Nations; non-commercial use, with attribution".
+HRC Voting is independent of the United Nations.

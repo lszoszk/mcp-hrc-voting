@@ -12,6 +12,7 @@
     "docs",
     "README.md",
     "LICENSE",
+    "NOTICE",
     "CITATION.cff"
   ],
   "scripts": {
@@ -43,5 +44,5 @@
     "type": "git",
     "url": "https://github.com/lszoszk/mcp-hrc-voting.git"
   },
-  "license": "SEE LICENSE IN LICENSE"
+  "license": "Apache-2.0"
 }

@@ -1,6 +1,6 @@
 # mcp-hrc-voting
 
-[![MCP](https://img.shields.io/badge/MCP-Server-blue)](https://modelcontextprotocol.io) [![Node](https://img.shields.io/badge/Node-18%2B-brightgreen)](https://nodejs.org) [![License: PolyForm Noncommercial](https://img.shields.io/badge/license-PolyForm%20Noncommercial-orange)](LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21281232.svg)](https://doi.org/10.5281/zenodo.21281232)
+[![MCP](https://img.shields.io/badge/MCP-Server-blue)](https://modelcontextprotocol.io) [![Node](https://img.shields.io/badge/Node-18%2B-brightgreen)](https://nodejs.org) [![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21281232.svg)](https://doi.org/10.5281/zenodo.21281232)
 
 Model Context Protocol server for **UN human-rights voting records**: how States voted at the Commission on
 Human Rights (1946–2006), the Human Rights Council (2006–) and, as plenary votes, the General Assembly's Third
@@ -131,6 +131,8 @@ record URL the tools return.
 
 ## Licence
 
-[PolyForm Noncommercial 1.0.0](LICENSE): research, education, non-profit and personal use are free; commercial use needs a
-separate licence from the author. The voting records are public UN documents; the General Assembly voting data are
+Code: [Apache License 2.0](LICENSE) (see also [`NOTICE`](NOTICE)). Versions published before 9 December 2026 were licensed
+under PolyForm Noncommercial 1.0.0. The bundled data in `data/` are the HRC Voting dataset and keep its licence (PolyForm
+Noncommercial 1.0.0): research, education, non-profit and personal use are free; commercial use needs a separate licence
+from the author. The voting records are public UN documents; the General Assembly voting data are
 "Copyright, United Nations; non-commercial use, with attribution". HRC Voting is independent of the United Nations.

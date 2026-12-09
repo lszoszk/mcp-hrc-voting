@@ -95,7 +95,7 @@ export function info() {
     coverage: 'Commission on Human Rights 1946–2006 and Human Rights Council 2006– (OHCHR Library "Voting" collection); General Assembly Third Committee texts decided by recorded vote, plenary, 1970– (UN Dag Hammarskjöld Library, GA voting data v5).',
     not_included: 'General Assembly committee-stage votes and resolution texts (see the Hugging Face dataset lszoszk/hrc-voting).',
     independent_of_the_un: true,
-    licence: 'PolyForm Noncommercial 1.0.0 (research, education and non-profit use free; commercial use needs a licence).',
+    licence: 'Dataset: PolyForm Noncommercial 1.0.0 (research, education and non-profit use free; commercial use needs a licence). Server code: Apache-2.0.',
     read_first: ['hrc_voting_known_gaps tool', 'resource hrcv://docs/pitfalls'],
   };
 }
